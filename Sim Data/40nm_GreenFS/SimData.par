@@ -1,0 +1,18 @@
+%%%%    (maintain 5 header lines)
+These data represent simulated BASsim timestamp data in a real-data-compatible ASCII format
+The file list below can be analyzed with the real-data notebook using the same MT-clock correction
+Each text file contains two columns, with the second column filled with zeroes
+%%%%
+
+Sim_40nm_GreenFS_1.txt
+Sim_40nm_GreenFS_2.txt
+Sim_40nm_GreenFS_3.txt
+Sim_40nm_GreenFS_4.txt
+Sim_40nm_GreenFS_5.txt
+Sim_40nm_GreenFS_6.txt
+Sim_40nm_GreenFS_7.txt
+Sim_40nm_GreenFS_8.txt
+Sim_40nm_GreenFS_9.txt
+Sim_40nm_GreenFS_10.txt
+datatype TotTime MTclock bintime driftwinA driftwinB driftwinC threshA threshB threshC corrt dofit colA colB colC
+1 10 82.31e-12 0.0005 0 0 0 1 1 1 0.003 0 1 0 0

@@ -1,0 +1,110 @@
+{
+  "created_at": "2026-05-02T13:19:13",
+  "source_results_dir": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749",
+  "source_mode": "fast",
+  "source_snapshot_file": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/simulation_snapshot.npz",
+  "source_run_settings_file": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/run_settings.json",
+  "source_snapshot_metadata_file": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/simulation_snapshot_metadata.json",
+  "copied_run_settings_file": "run_settings.json",
+  "copied_snapshot_metadata_file": "simulation_snapshot_metadata.json",
+  "createfiles_notebook": "notebooks/06_createfiles/BASsim_createfiles.ipynb",
+  "simdata_dir": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/exports/SimData",
+  "par_file": "SimData.par",
+  "num_files": 10,
+  "output_prefix": "Sim_40nm_GreenFS",
+  "raw_mt_clock_psec": 82.31,
+  "mt_clock_correction_factor": 2.0,
+  "effective_mt_clock_s": 1.6462e-10,
+  "per_file_acquisition_time_s": 10.0,
+  "scan_speed_m_per_s": 0.005,
+  "files": [
+    {
+      "path": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/exports/SimData/Sim_40nm_GreenFS_1.txt",
+      "name": "Sim_40nm_GreenFS_1.txt",
+      "n_arrivals": 650684,
+      "first_cycle": 20547210,
+      "last_cycle": 60732233964,
+      "effective_duration_s": 9.997740355231743
+    },
+    {
+      "path": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/exports/SimData/Sim_40nm_GreenFS_2.txt",
+      "name": "Sim_40nm_GreenFS_2.txt",
+      "n_arrivals": 692582,
+      "first_cycle": 9100319,
+      "last_cycle": 60723420385,
+      "effective_duration_s": 9.996289463752907
+    },
+    {
+      "path": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/exports/SimData/Sim_40nm_GreenFS_3.txt",
+      "name": "Sim_40nm_GreenFS_3.txt",
+      "n_arrivals": 693858,
+      "first_cycle": 32550328,
+      "last_cycle": 60743719383,
+      "effective_duration_s": 9.999631084798825
+    },
+    {
+      "path": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/exports/SimData/Sim_40nm_GreenFS_4.txt",
+      "name": "Sim_40nm_GreenFS_4.txt",
+      "n_arrivals": 796954,
+      "first_cycle": 20150614,
+      "last_cycle": 60723487043,
+      "effective_duration_s": 9.99630043693849
+    },
+    {
+      "path": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/exports/SimData/Sim_40nm_GreenFS_5.txt",
+      "name": "Sim_40nm_GreenFS_5.txt",
+      "n_arrivals": 713225,
+      "first_cycle": 1979063,
+      "last_cycle": 60744733886,
+      "effective_duration_s": 9.999798092338441
+    },
+    {
+      "path": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/exports/SimData/Sim_40nm_GreenFS_6.txt",
+      "name": "Sim_40nm_GreenFS_6.txt",
+      "n_arrivals": 812792,
+      "first_cycle": 9765921,
+      "last_cycle": 60719223905,
+      "effective_duration_s": 9.995598639265168
+    },
+    {
+      "path": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/exports/SimData/Sim_40nm_GreenFS_7.txt",
+      "name": "Sim_40nm_GreenFS_7.txt",
+      "n_arrivals": 707090,
+      "first_cycle": 500381,
+      "last_cycle": 60738689613,
+      "effective_duration_s": 9.99880308411516
+    },
+    {
+      "path": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/exports/SimData/Sim_40nm_GreenFS_8.txt",
+      "name": "Sim_40nm_GreenFS_8.txt",
+      "n_arrivals": 826120,
+      "first_cycle": 33972783,
+      "last_cycle": 60745760408,
+      "effective_duration_s": 9.999967078297729
+    },
+    {
+      "path": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/exports/SimData/Sim_40nm_GreenFS_9.txt",
+      "name": "Sim_40nm_GreenFS_9.txt",
+      "n_arrivals": 611263,
+      "first_cycle": 14374776,
+      "last_cycle": 60745431606,
+      "effective_duration_s": 9.999912951020615
+    },
+    {
+      "path": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/exports/SimData/Sim_40nm_GreenFS_10.txt",
+      "name": "Sim_40nm_GreenFS_10.txt",
+      "n_arrivals": 746369,
+      "first_cycle": 14139406,
+      "last_cycle": 60735667741,
+      "effective_duration_s": 9.998305623508772
+    }
+  ],
+  "first_file": {
+    "path": "/Users/puchalla/Desktop/Github_testing/BASsim2026/results/BASsim_results_20260502_120749/exports/SimData/Sim_40nm_GreenFS_1.txt",
+    "name": "Sim_40nm_GreenFS_1.txt",
+    "n_arrivals": 650684,
+    "first_cycle": 20547210,
+    "last_cycle": 60732233964,
+    "effective_duration_s": 9.997740355231743
+  }
+}

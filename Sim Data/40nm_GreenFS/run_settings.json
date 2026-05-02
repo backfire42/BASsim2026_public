@@ -1,0 +1,40 @@
+{
+  "run": {
+    "mode": "fast",
+    "use_fixed_seed": false,
+    "fixed_seed": 12345
+  },
+  "simulation": {
+    "C_molar": 1e-11,
+    "Rp": 32000000.0,
+    "D": 1e-11,
+    "total_time": 10.0,
+    "bin_dt": 4e-06,
+    "w0": 3e-07,
+    "axial_factor": 3.0,
+    "beta_ax": 1.0,
+    "include_bg": false,
+    "bg_rate": 0.0,
+    "beam_shape": "gl",
+    "v_flow": 0.005,
+    "res_factor": 10.0,
+    "target_decades": 2.0,
+    "box_decade_margin": 0.0,
+    "sigma_b": 0.0,
+    "seed": null
+  },
+  "full_quality_overrides": {
+    "total_time": 4.0,
+    "bin_dt": 1e-06
+  },
+  "analysis": {
+    "multitau_M": 16,
+    "multitau_P": 2,
+    "S_fixed": 3.0,
+    "alpha": 0.5
+  },
+  "export": {
+    "enabled": true
+  },
+  "saved_utc": "2026-05-02T16:07:50Z"
+}
